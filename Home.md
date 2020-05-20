@@ -4,7 +4,7 @@
 
 ## Modding Guides:
 * ### Creating Maps
-  * [Part 1: Things to know before you start (Don't Skip This)](https://github.com/KOYK/Tiberian-Dawn-Original/wiki/Things-to-know-before-you-start-(Don't-Skip-This))
+  * [Part 1: Things to know before you start (Don't Skip This)](https://github.com/KOYK/Tiberian-Dawn-Original/wiki/Creating-Maps:-Part-1))
 
   * Creating Multiplayer maps
 
