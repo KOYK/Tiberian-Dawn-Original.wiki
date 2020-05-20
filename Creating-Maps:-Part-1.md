@@ -3,4 +3,4 @@
 
 
 
-Go To Part 2
+[Go To Part 2](https://github.com/KOYK/Tiberian-Dawn-Original/wiki/Creating-Maps:-Part-1)
