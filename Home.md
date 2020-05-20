@@ -1,9 +1,16 @@
-# Welcome to the Tiberian-Dawn-Original wiki!
+# Welcome to the Tiberian Dawn Original wiki!
 
-## Modding:
-### Traits:
-[Actor Traits](https://github.com/OpenRA/docs/blob/master/api/playtest/traits.md)
 
-[Weapons Traits](https://github.com/OpenRA/docs/blob/master/api/playtest/weapons.md)
 
-[LUA](https://github.com/OpenRA/docs/blob/master/api/playtest/lua.md)
+## Modding Guides:
+* ### Creating Maps
+  * Things to know before you start (Don't Skip This)
+
+  * Creating Multiplayer maps
+
+  * Creating Singleplayer maps
+
+* ### Playtest Traits:
+  * [Actor Traits](https://github.com/OpenRA/docs/blob/master/api/playtest/traits.md)
+  * [Weapons Traits](https://github.com/OpenRA/docs/blob/master/api/playtest/weapons.md)
+  * [LUA](https://github.com/OpenRA/docs/blob/master/api/playtest/lua.md)
