@@ -1,4 +1,4 @@
-# Things to know before you start (Don't Skip This)
+# Things to know before you start
 
 
 
