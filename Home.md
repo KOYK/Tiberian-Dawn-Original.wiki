@@ -6,9 +6,9 @@
 * ### Creating Maps
   * [Part 1: Things to know before you start (Don't Skip This)](https://github.com/KOYK/Tiberian-Dawn-Original/wiki/Creating-Maps:-Part-1))
 
-  * Creating Multiplayer maps
+  * Part 2: Creating Multiplayer maps
 
-  * Creating Singleplayer maps
+  * Part 3: Creating Singleplayer maps
 
 * ### Playtest Traits:
   * [Actor Traits](https://github.com/OpenRA/docs/blob/master/api/playtest/traits.md)
