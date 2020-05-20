@@ -6,7 +6,7 @@
 * ### Creating Maps
   * [Part 1: Things to know before you start (Don't Skip This)](https://github.com/KOYK/Tiberian-Dawn-Original/wiki/Creating-Maps:-Part-1))
 
-  * [Part 2: Creating Multiplayer maps](https://github.com/KOYK/Tiberian-Dawn-Original/wiki/Creating-Maps-:Part-2)
+  * [Part 2: Creating Multiplayer maps](https://github.com/KOYK/Tiberian-Dawn-Original/wiki/Creating-Maps:-Part-2)
 
   * [Part 3: Creating Singleplayer maps](https://github.com/KOYK/Tiberian-Dawn-Original/wiki/Creating-Maps-Part-3:)
 
